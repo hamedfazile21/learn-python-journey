@@ -6,6 +6,16 @@ def hello(txt):
 
 hello("Hello World")
 
+def calc(num):
+    return num + 5
+
+print(calc(10) , "------")
+
+def calculate_total(total , tax):
+    calc = total + tax
+    return calc
+
+print(calculate_total(200 , 20))
 
 
 # ======================= Built in Function ==============================
