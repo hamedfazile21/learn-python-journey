@@ -34,6 +34,13 @@ def muti_para(*txts):
         print(txt)
 
 print(muti_para("Hamed" , "Mahmood" , "Mahsa"))
+
+def global_var():
+    global name
+    name= "Hamed"
+global_var()
+print(name)
+
 # ======================= Built in Function ==============================
 list_var = [1,2,3,4,5,6,7,8]
 # length
