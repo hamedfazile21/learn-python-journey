@@ -29,3 +29,11 @@ except ZeroDivisionError:
 # This line will be executed regardless of whether an exception occurred
 print("outside of try and except block")
 
+
+a = 1
+try:
+    b = int(input("Please enter a number to divide a: "))
+    a = a / b
+    print("Success a =", a)
+except:
+    print("There was an error")
