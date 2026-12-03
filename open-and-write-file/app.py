@@ -28,3 +28,10 @@ with open('./file2.txt','w') as write_file:
 
 with open('./file2.txt' , "a") as add_text:
     add_text.write('\nthis is from other with')
+
+
+# write a file base on another file
+with open('./file2.txt' , "r") as copy_file:
+    with open("./file3.txt" , "w") as write_file:
+        for line in copy_file:
+            write_file.write(line)
