@@ -10,4 +10,8 @@ profile = {"Name" : ["Hamed" , "Mahmood" , "Ali" , "Jama"] , "Age" : [34,2,1,34]
 
 profile_df = pd.DataFrame(profile)
 
-print(profile_df)
+
+df_new = profile_df
+df_new.index=["a" , "b" , "c" , "d"]
+
+print(df_new.iloc[0:1 , 0:2])
